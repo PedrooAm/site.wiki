@@ -28,3 +28,29 @@ apareccer
 toda
 numa
 linha
+
+## Listas
+
+listas podem ser ordenadas ou nao ordenadas
+
+### Listas não ordenadas
+
+listas nao ordenadas podem ser criadas utilizando o -,+ ou *
+
+- pequeno almoco
+    - galão
+- almoco
+- jantar
+
+### Listas Ordenadas
+ 
+ listas ordenadas sao criadas escrevendo um numero, seguido de um ponto final e um espaço
+
+ 1. primerio item
+ 2. Segundo item
+    1. terceiro item
+    1. olaa
+    2. ti
+    3. terceiro
+ 5. Lista   
+    4. quarto item
