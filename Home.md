@@ -54,3 +54,52 @@ listas nao ordenadas podem ser criadas utilizando o -,+ ou *
     3. terceiro
  5. Lista   
     4. quarto item
+
+## Realce
+
+- **Palavras a negrito** - rodear texto a negrito com dois *
+- *italico* - rodear o texto com um *
+- ~~rasurado~~ - rodear com dois ~~
+
+- ``monoespaço`` - rodear o texto com dois ``
+
+## Links
+
+Para criar links utiliza se parentesis retos e parentisis curvos
+
+- [link](https://youtu.be/Kn-3GxGadRw)
+
+Links de referencia
+
+- [Google home][Google]
+- [github][1]
+- [Markdown Guide]
+
+
+
+
+[Google]: https://google.com
+[1]: https://github.com
+
+
+## Imagens
+
+Imagens são como links, só com um ponto de exclamação no inicio
+
+![markdown](https://seekicon.com/free-icon-download/markdown_4.png)
+
+texto depois da imgem
+<hr>
+
+## Codigo
+
+posso escrever codigo que vai aparecer na mesma linha usando ` print("ola") ` como e este caso 
+
+Blocos de codigo
+
+```
+n = input("qual numero")
+y = n*2
+print(y)
+
+```
