@@ -76,7 +76,9 @@ Links de referencia
 - [Markdown Guide]
 
 
+[Voltar ao inicio](#wiki-do-projeto-1site)
 
+[Link para outra pagina](sintaxe-extendida)
 
 [Google]: https://google.com
 [1]: https://github.com
@@ -103,3 +105,12 @@ y = n*2
 print(y)
 
 ```
+
+---
+
+## Citações
+
+>To or not to be?
+> 
+>that is the question!
+>> subcitação
